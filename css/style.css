@@ -1,0 +1,6 @@
+.form-control:focus{
+    box-shadow: none;
+}
+img{
+    width: 50px;
+}

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="d-flex">
+    <aside class="sidebar d-flex flex-column">
+        <div class="logo">
+            <img src="Images/logo.png" class="img-fluid" alt="logo">
+        </div>
+        <div class="middle-icons d-flex flex-column align-items-center">
+            <div class="hamburger mb-4" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="bottom-icons d-flex flex-column align-items-center">
+            <button class="icon-btn mb-3">🌐</button>
+            <button class="icon-btn mb-3">🔗</button>
+        </div>
+
+    </aside>
+
+    <main class="main-content flex-grow-1 p-4">
+
+        <div class="gallery-page" id="galleryPage">
+            <div class="row g-4">
+
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="kabsa">
+                        <img src="Images/1.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Kabsa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="asado">
+                        <img src="Images/2.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Asado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="migas">
+                        <img src="Images/3.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Migas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="sushi">
+                        <img src="Images/4.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Sushi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="locro">
+                        <img src="Images/5.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Locro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="burek">
+                        <img src="Images/6.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Burek</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="corba">
+                        <img src="Images/7.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Corba</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="kumpir">
+                        <img src="Images/8.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Kumpir</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="knafeh">
+                        <img src="Images/9.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Knafeh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="tamiya">
+                        <img src="Images/10.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Tamiya</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="bistek">
+                        <img src="Images/11.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Bistek</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="paella">
+                        <img src="Images/12.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Paella</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="faina">
+                        <img src="Images/13.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Fainá</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="wontons">
+                        <img src="Images/14.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Wontons</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="kafteji">
+                        <img src="Images/15.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Kafteji</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="big-mac">
+                        <img src="Images/16.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Big Mac</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="lasagne">
+                        <img src="Images/17.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Lasagne</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="timbits">
+                        <img src="Images/18.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Timbits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="dal-fry">
+                        <img src="Images/19.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Dal fry</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="koshari">
+                        <img src="Images/20.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Koshari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="poutine">
+                        <img src="Images/21.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Poutine</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="churros">
+                        <img src="Images/22.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Churros</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="kapsalon">
+                        <img src="Images/23.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Kapsalon</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="moussaka">
+                        <img src="Images/24.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Moussaka</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="food-card position-relative" data-recipe="shawarma">
+                        <img src="Images/25.jpg" class="img-fluid">
+                        <div class="overlay">
+                            <div class="hover-box">
+                                <span class="food-name">Shawarma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="categories-page d-none" id="categoriesPage">
+            <div class="d-flex align-items-center mb-4">
+                <button class="btn btn-light me-3" id="backButtonFromCategories">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <h1 class="page-title mb-0">Categories</h1>
+            </div>
+            
+            <div class="container-fluid">
+                <div class="row g-4">
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="beef">
+                            <img src="Images/beef.png" alt="Beef" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Beef</h3>
+                                <p class="category-description">Beef is the culinary name for meat from cattle, particularly skeletal muscle. Humans have been eating beef since prehistoric times.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="chicken">
+                            <img src="Images/chicken.png" alt="Chicken" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Chicken</h3>
+                                <p class="category-description">Chicken is a type of domesticated fowl, a subspecies of the red junglefowl. It is one of the most common</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="dessert">
+                            <img src="Images/dessert.png" alt="Dessert" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Dessert</h3>
+                                <p class="category-description">Dessert is a course that concludes a meal. The course usually consists of sweet foods, such as confections dishes or</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="lamb">
+                            <img src="Images/lamb.png" alt="Lamb" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Lamb</h3>
+                                <p class="category-description">Lamb, hogget, and mutton are the meat of domestic sheep at different ages. A sheep in its first</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="miscellaneous">
+                            <img src="Images/miscellaneous.png" alt="Miscellaneous" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Miscellaneous</h3>
+                                <p class="category-description">General foods that don't fit into another category</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="pasta">
+                            <img src="Images/pasta.png" alt="Pasta" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Pasta</h3>
+                                <p class="category-description">Pasta is a staple food of traditional Italian cuisine, with the first reference dating to 1154 in Sicily.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="pork">
+                            <img src="Images/pork.png" alt="Pork" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Pork</h3>
+                                <p class="category-description">Pork is the culinary name for meat from a domestic pig. It is the most commonly consumed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="seafood">
+                            <img src="Images/seafood.png" alt="Seafood" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Seafood</h3>
+                                <p class="category-description">Seafood is any form of sea life regarded as food by humans. Seafood prominently includes fish and shellfish.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="side">
+                            <img src="Images/side.png" alt="Side" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Side</h3>
+                                <p class="category-description">A side dish, sometimes referred to as a side order, side item, or simply a side, is a food item</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="starter">
+                            <img src="Images/starter.png" alt="Starter" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Starter</h3>
+                                <p class="category-description">An entrée in modern French table service and that of much of the English-speaking world</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="vegan">
+                            <img src="Images/vegan.png" alt="Vegan" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Vegan</h3>
+                                <p class="category-description">Veganism is both the practice of abstaining from the use of animal products, particularly in diet</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="vegetarian">
+                            <img src="Images/vegetarian.png" alt="Vegetarian" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Vegetarian</h3>
+                                <p class="category-description">Vegetarianism is the practice of abstaining from the consumption of meat</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="breakfast">
+                            <img src="Images/breakfast.png" alt="Breakfast" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Breakfast</h3>
+                                <p class="category-description">Breakfast is the first meal of a day. The word in English refers to breaking the fasting period</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+                        <div class="category-card" data-category="goat">
+                            <img src="Images/goat.png" alt="Goat" class="category-image">
+                            <div class="category-overlay">
+                                <h3 class="category-name">Goat</h3>
+                                <p class="category-description">The domestic goat or simply goat is a subspecies of C. aegagrus domesticated from the wild goat</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="category-recipes-page d-none" id="categoryRecipesPage">
+            <div class="d-flex align-items-center mb-4">
+                <button class="btn btn-light me-3" id="backButtonFromCategoryRecipes">
+                    <i class="fas fa-arrow-left"></i> Back to Categories
+                </button>
+                <h1 class="page-title mb-0" id="categoryRecipesTitle">Category Recipes</h1>
+            </div>
+            
+            <div class="container-fluid">
+                <div class="row g-4" id="categoryRecipesGrid">
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<div id="recipeDetail" class="recipe-detail-page d-none">
+    <div class="recipe-container">
+        <button class="btn btn-light mb-4" id="backButton">
+            <i class="fas fa-arrow-left"></i> Back to Gallery
+        </button>
+        <div class="recipe-header">
+            <div class="recipe-image-container">
+                <img id="recipeImage" src="Images/1.jpg" class="img-fluid rounded" alt="Recipe Image">
+            </div>
+            
+            <div class="recipe-info">
+                <h1 id="recipeTitle" class="recipe-title">Kabsa</h1>
+                
+                <div class="recipe-meta">
+                    <div class="meta-item">
+                        <div class="meta-label">Area</div>
+                        <div id="recipeArea" class="meta-value">Saudi Arabian</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-label">Category</div>
+                        <div id="recipeCategory" class="meta-value">Chicken Recipes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-content">
+            <div class="ingredients-section">
+                <h3 class="section-title">Ingredients</h3>
+                <table class="ingredients-table" id="ingredientsTable">
+                </table>
+            </div>
+
+            <div class="instructions-section">
+                <h3 class="section-title">Instructions</h3>
+                <div class="instructions-list" id="instructionsList">
+                </div>
+            </div>
+        </div>
+
+        <div class="tags-section">
+            <h4 class="tags-title">
+                <i class="fas fa-tags"></i> Tags :
+            </h4>
+            <div id="recipeTags" class="tags-container">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="searchPage" class="recipe-detail-page d-none">
+    <div class="recipe-container">
+        <button class="btn btn-light mb-4" id="backButtonSearch">
+            <i class="fas fa-arrow-left"></i> Back to Gallery
+        </button>
+
+        <div class="search-header">
+            <h1 class="recipe-title">Search</h1>
+        </div>
+        <div class="search-section mb-5">
+            <h3 class="section-title">Search By Name</h3>
+            <div class="search-input-container">
+                <input type="text" id="searchByName" class="search-input" placeholder="Enter recipe name...">
+                <button class="search-btn" id="searchByNameBtn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+            <div id="nameResults" class="search-results mt-3">
+            </div>
+        </div>
+        <div class="search-section">
+            <h3 class="section-title">Search By First Letter</h3>
+            <div class="letters-grid" id="lettersGrid">
+            </div>
+            <div id="letterResults" class="search-results mt-3">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="nav-overlay d-none" id="navOverlay">
+    <div class="nav-container">
+        <button class="close-nav" id="closeNav">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="nav-menu">
+            <a href="#" class="nav-item" data-page="searchPage">
+                <span class="nav-text">Search</span>
+            </a>
+            <a href="#" class="nav-item" data-page="categoriesPage">
+                <span class="nav-text">Categories</span>
+            </a>
+            <a href="#" class="nav-item">
+                <span class="nav-text">Area</span>
+            </a>
+            <a href="#" class="nav-item">
+                <span class="nav-text">Ingredients</span>
+            </a>
+            <a href="#" class="nav-item">
+                <span class="nav-text">Contact Us</span>
+            </a>
+        </div>
+
+        <div class="nav-bottom">
+            <div class="social-icons">
+                <button class="nav-icon-btn">
+                    <i class="fab fa-google"></i>
+                </button>
+                <button class="nav-icon-btn">
+                    <i class="fab fa-facebook-f"></i>
+                </button>
+                <button class="nav-icon-btn">
+                    <i class="fab fa-twitter"></i>
+                </button>
+            </div>
+            <div class="nav-footer">
+                <p>Copyright © 2019 All Rights Reserved.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="contactPage" class="recipe-detail-page d-none">
+    <div class="recipe-container">
+        <button class="btn btn-light mb-4" id="backButtonContact">
+            <i class="fas fa-arrow-left"></i> Back to Gallery
+        </button>
+
+        <div class="contact-header">
+            <h1 class="recipe-title">Contact Us</h1>
+        </div>
+        
+        <div class="contact-section">
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <div class="form-column">
+                        <div class="form-group">
+                            <div class="form-label">Enter Your Name</div>
+                            <input type="text" id="userName" name="userName" class="form-input">
+                            <div class="error-message" id="nameError">Special characters and numbers not allowed</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-label">Enter Your Email</div>
+                            <input type="email" id="userEmail" name="userEmail" class="form-input">
+                            <div class="error-message" id="emailError">Email not valid *example@yyyzzz</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-label">Enter Your Phone</div>
+                            <input type="tel" id="userPhone" name="userPhone" class="form-input">
+                            <div class="error-message" id="phoneError">Enter valid Phone Number</div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-column">
+                        <div class="form-group">
+                            <div class="form-label">Enter Your Age</div>
+                            <input type="number" id="userAge" name="userAge" class="form-input">
+                            <div class="error-message" id="ageError">Enter valid age</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-label">Enter Your Password</div>
+                            <input type="password" id="userPassword" name="userPassword" class="form-input">
+                            <div class="error-message" id="passwordError">Enter valid password "Minimum eight characters, at least one letter and one number."</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-label">Repassword</div>
+                            <input type="password" id="userRepassword" name="userRepassword" class="form-input">
+                            <div class="error-message" id="repasswordError">Passwords do not match</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-submit">
+                    <button type="submit" class="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
